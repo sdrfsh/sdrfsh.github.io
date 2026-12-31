@@ -1,4 +1,4 @@
-import{C as e,D as t,E as n,O as r,S as i,T as a,_ as o,a as s,b as c,c as l,d as u,f as d,g as f,h as p,i as m,l as h,m as g,n as _,o as v,p as y,r as b,s as x,t as S,u as C,v as w,w as T,x as E,y as D}from"./index-BzAauZCB.js";var O=`https://huggingface.co/sdrfsh/alexnet-door-entry-classifier`,k={ml:{track:`ml`,headline:`Machine Learning Engineer`,summary:`A camera. A CNN small enough to run on a wall-mounted board. One question: what is this person about to do?
+import{C as e,D as t,E as n,O as r,S as i,T as a,_ as o,a as s,b as c,c as l,d as u,f as d,g as f,h as p,i as m,l as h,m as g,n as _,o as v,p as y,r as b,s as x,t as S,u as C,v as w,w as T,x as E,y as D}from"./index-BQyW7nsl.js";var O=`https://huggingface.co/sdrfsh/alexnet-door-entry-classifier`,k={ml:{track:`ml`,headline:`Machine Learning Engineer`,summary:`A camera. A CNN small enough to run on a wall-mounted board. One question: what is this person about to do?
 
 That was my thesis. No dataset existed, so I made one.
 
